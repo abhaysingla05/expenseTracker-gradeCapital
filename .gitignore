@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# local env files
+.env
+.env*.local
+
+# macOS
+.DS_Store
+
+# Backend
+backend/dist/
+backend/data/
+
+# Frontend
+frontend/.expo/
+frontend/dist/
+frontend/web-build/
+frontend/expo-env.d.ts
+frontend/ios/
+frontend/android/
