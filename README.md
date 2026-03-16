@@ -7,7 +7,7 @@ Time to build: ~3 hours (with AI assistance)
 
 ## 🎥 Demo
 
-*Coming Soon - Add your screen recording link here*
+https://drive.google.com/file/d/1arkjGlBDm_63sjEIMCSnpwb_vK3hFUp1/view?usp=sharing
 
 ## ✨ Features
 
